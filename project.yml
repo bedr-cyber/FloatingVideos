@@ -1,1 +1,22 @@
-
+name: FloatingVideoPlayer
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  FloatingVideoPlayer:
+    type: application
+    platform: iOS
+    sources:
+      - path: .
+        excludes:
+          - "project.yml"
+          - "README.md"
+          - "Info.plist"
+          - ".github/**"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.floatingvideoplayer
+        INFOPLIST_FILE: Info.plist
+        SWIFT_VERSION: "5.9"
+        CODE_SIGNING_ALLOWED: "NO"
